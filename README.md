@@ -1,20 +1,22 @@
 # Kliq News
+
 ###### Features Implemented:
+
 1. Login and Register
 2. Firebase authentication and Storage
-    => Save name, email and userId in Firebase storage
-4. Fetch latest news through https://newsdata.io/
-5. Favourite/UnFavourite News
-6. Hive for local storage that save favourite news
-7. Light and Dark Mode
-8. Fetch user details
-9. Custom Widgets
-10. Clean Architecture
-11. Riverpod as State management
-12. Filter news (category, sentiments, language, image)
-
+   => Save name, email and userId in Firebase storage
+3. Fetch latest news through https://newsdata.io/
+4. Favourite/UnFavourite News
+5. Hive for local storage that save favourite news
+6. Light and Dark Mode
+7. Fetch user details
+8. Custom Widgets
+9. Clean Architecture
+10. Riverpod as State management
+11. Filter news (category, sentiments, language, image)
 
 ## Get Started
+
 To get started, first clone or download the repository to your pc or laptop. Then run `flutter pub get` command in your terminal to download and cache all the dependencies. After that make sure to run `dart run build_runner build --delete-conflicting-outputs` command to execute the code generator to generate necessary files related to `freezed` and `json serialization`. And you are good to go 🚀.
 
 **To run the app:**
@@ -64,9 +66,10 @@ lib
 ├── firebase_options.dart
 └── main.dart
 ```
+
 ## Firebase Screenshots
 
-![Screenshot 2024-06-02 at 10 13 35 AM](https://github.com/SaujanBindukar/kliq_movies/assets/34705432/1408a6cf-0891-4a2f-bb0f-5e0ef2c3f812)
+<!-- ![Screenshot 2024-06-02 at 10 13 35 AM](https://github.com/SaujanBindukar/kliq_movies/assets/34705432/1408a6cf-0891-4a2f-bb0f-5e0ef2c3f812)
 
 
 ![Screenshot 2024-06-02 at 10 14 14 AM](https://github.com/SaujanBindukar/kliq_movies/assets/34705432/9850b11f-2faf-492c-9a01-eced18c23374)
@@ -101,4 +104,4 @@ https://github.com/SaujanBindukar/kliq_movies/assets/34705432/fbfa21de-2817-4fb7
 
 
 
-
+ -->
