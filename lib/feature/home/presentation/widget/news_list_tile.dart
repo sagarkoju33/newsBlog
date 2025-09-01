@@ -27,7 +27,7 @@ class NewsListTile extends HookConsumerWidget {
           NewsImage(newsData: newsData),
           Expanded(
             child: Padding(
-              padding: const EdgeInsets.symmetric(vertical: 24, horizontal: 10),
+              padding: const EdgeInsets.symmetric(vertical: 0, horizontal: 10),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,

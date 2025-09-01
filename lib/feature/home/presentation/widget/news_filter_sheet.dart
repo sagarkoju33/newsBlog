@@ -1,3 +1,5 @@
+import 'dart:developer';
+
 import 'package:flutter/material.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:kliq_movies/core/utils/news_category.dart';
@@ -18,6 +20,7 @@ class _NewsFilterSheetState extends ConsumerState<NewsFilterSheet> {
   @override
   Widget build(BuildContext context) {
     final newsFilter = ref.watch(newsFilterController);
+    log("the log is =======>==== ${newsFilter.category?.label ?? ""}");
     return Wrap(
       children: [
         Padding(
